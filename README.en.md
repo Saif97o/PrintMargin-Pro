@@ -1,0 +1,66 @@
+<div align="center">
+
+![PrintMargin PRO — CMYK print production](printmargin-cover.svg)
+
+[![العربية](https://img.shields.io/badge/العربية-00AEEF?style=for-the-badge)](README.md) [![English](https://img.shields.io/badge/English-EC008C?style=for-the-badge)](README.en.md)
+
+[![OPEN_CALCULATOR](https://img.shields.io/badge/OPEN_CALCULATOR-171C24?style=for-the-badge&logo=githubpages&logoColor=white)](https://saif97o.github.io/PrintMargin-Pro/?lang=en)
+
+[Launch the calculator](https://saif97o.github.io/PrintMargin-Pro/?lang=en) · [HTML](index.html) · CMYK · RTL / LTR
+
+</div>
+
+---
+
+## Precision starts with the margin
+
+**PrintMargin PRO** is a practical centering calculator for graphic designers, print operators and production teams. Find the equal offset on both sides of an artwork from two measurements.
+
+### Built for print production
+
+| Feature | Production benefit |
+| :--- | :--- |
+| Instant calculation | Get the margin as you enter measurements |
+| Proportional preview | Visualize the artwork and both margins |
+| Centimeter units | Decimal values and Western numerals |
+| Bilingual interface | Arabic Naskh and English, RTL / LTR |
+| Copy and reset | Reuse the measurement in design software |
+| Responsive layout | Use on desktop or mobile without installation |
+
+### Working example
+
+| Total width | Artwork | Left margin | Right margin |
+| :---: | :---: | :---: | :---: |
+| 100 cm | 60 cm | **20 cm** | **20 cm** |
+
+```text
+Margin = (Total width − Artwork width) / 2
+       = (100 − 60) / 2
+       = 20 cm
+```
+
+### How to use
+
+1. Open the [calculator](https://saif97o.github.io/PrintMargin-Pro/?lang=en) and select your language.
+2. Enter the total width and artwork width in centimeters.
+3. Review the result and preview, then copy the required margin.
+
+You may also download and open `index.html` locally. Calculations work without a server or installation; the hosted Arabic font needs internet access when not cached.
+
+### Visual identity
+
+Inspired by **Cyan / Magenta / Yellow / Key (Black)**. The layout preview is proportional and illustrative, not a print-ready document or a color-managed CMYK proof.
+
+### Rights and usage
+
+All rights reserved to the project owner, **Saif Salah**. This repository is public for viewing; no open-source license grants general redistribution or republication rights. Visitors may view and fork the repository under GitHub's terms.
+
+---
+
+<div align="center">
+
+**PRINTMARGIN / PRO** · Designed for the print floor
+
+[GitHub · Saif97o](https://github.com/Saif97o) | [التوثيق العربي](README.md)
+
+</div>
