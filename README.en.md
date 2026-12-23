@@ -22,7 +22,7 @@
 | :--- | :--- |
 | Instant calculation | Get the margin as you enter measurements |
 | Proportional preview | Visualize the artwork and both margins |
-| Centimeter units | Decimal values and Western numerals |
+| Three measurement units | cm (default), mm, in — automatic conversion, decimal values and Western numerals |
 | Bilingual interface | Arabic Naskh and English, RTL / LTR |
 | Copy and reset | Reuse the measurement in design software |
 | Responsive layout | Use on desktop or mobile without installation |
@@ -42,10 +42,12 @@ Margin = (Total width − Artwork width) / 2
 ### How to use
 
 1. Open the [calculator](https://saif97o.github.io/PrintMargin-Pro/?lang=en) and select your language.
-2. Enter the total width and artwork width in centimeters.
+2. Select cm, mm or in, then enter the total width and artwork width. Changing the unit automatically converts existing measurements.
 3. Review the result and preview, then copy the required margin.
 
 You may also download and open `index.html` locally. Calculations work without a server or installation; the hosted Arabic font needs internet access when not cached.
+
+**Conversion:** 1 cm = 10 mm; 1 in = 2.54 cm = 25.4 mm.
 
 ### Visual identity
 
