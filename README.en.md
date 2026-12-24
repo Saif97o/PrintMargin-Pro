@@ -2,7 +2,7 @@
 
 ![PrintMargin PRO — CMYK print production](printmargin-cover.svg)
 
-[![العربية](https://img.shields.io/badge/العربية-00AEEF?style=for-the-badge)](README.md) [![English](https://img.shields.io/badge/English-EC008C?style=for-the-badge)](README.en.md)
+<a href="README.md"><img src="assets/readme-buttons/lang-ar.png" alt="اقرأ بالعربية" width="152" height="32"></a> <a href="README.en.md"><img src="assets/readme-buttons/lang-en.png" alt="Read in English" width="152" height="32"></a>
 
 [![OPEN_CALCULATOR](https://img.shields.io/badge/OPEN_CALCULATOR-171C24?style=for-the-badge&logo=githubpages&logoColor=white)](https://saif97o.github.io/PrintMargin-Pro/?lang=en)
 
