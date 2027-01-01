@@ -1,16 +1,21 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="press/night.svg">
+  <img src="press/day.svg" width="100%" alt="PrintMargin Pro · حساب الهوامش المتساوية">
+</picture>
 
-![PrintMargin PRO — CMYK print production](printmargin-cover.svg)
+<p dir="rtl"><strong>أدخل عرض الورقة وعرض التصميم لمعرفة البادئة على كل جانب.</strong></p>
 
-<a href="README.md"><img src="assets/readme-buttons/lang-ar.png" alt="اقرأ بالعربية" width="152" height="32"></a> <a href="README.en.md"><img src="assets/readme-buttons/lang-en.png" alt="Read in English" width="152" height="32"></a>
+Centre your artwork with two measurements in centimetres, millimetres or inches.
 
-<a href="https://saif97o.github.io/PrintMargin-Pro/?lang=ar"><img src="assets/readme-buttons/launch-ar.png" alt="افتح الحاسبة" width="180" height="32"></a>
+<p align="center">
+  <a href="https://saif97o.github.io/PrintMargin-Pro/?lang=ar"><img src="press/action.svg" width="360" alt="احسب الهامش · Calculate margins"></a>
+</p>
 
-[تشغيل الحاسبة مباشرة](https://saif97o.github.io/PrintMargin-Pro/?lang=ar) · [HTML](index.html) · CMYK · RTL / LTR
+<p align="center"><code>HTML · JavaScript</code></p>
 
-</div>
+[English guide](README.en.md) · [الدليل العربي](README.md)
 
----
+![PrintMargin Pro · معاينة الواجهة](https://raw.githubusercontent.com/Saif97o/Saif-Studio-Hub/main/public/images/PrintMargin-Pro.webp)
 
 <div dir="rtl">
 
@@ -67,10 +72,4 @@ Margin = (Total width − Artwork width) / 2
 
 ---
 
-<div align="center">
-
-**PRINTMARGIN / PRO** · Designed for the print floor
-
-[GitHub · Saif97o](https://github.com/Saif97o) | [English documentation](README.en.md)
-
-</div>
+<p align="center"><sub>Designed &amp; Developed by Saif S. Seead &nbsp; · &nbsp; GitHub: @saifiv</sub></p>
